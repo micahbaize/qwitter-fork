@@ -1,3 +1,3 @@
 Forge QA fixture
-Release label: preview
+Release label: preview (internal only)
 End of fixture
